@@ -421,3 +421,5 @@ svg { display: block; width: 1.15em; height: 1.15em; flex: none; }
   .snowfall, .celebration { display: none; }
   .reveal-ready [data-reveal]:not(.in-view) { opacity: 1; transform: none; }
 }
+
+.opening-adventure{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:12px}.opening-adventure .quiet-link{font-size:.77rem;min-height:44px;color:#e8d5b8}.opening-adventure .button{box-shadow:0 6px 25px #0b100f66}

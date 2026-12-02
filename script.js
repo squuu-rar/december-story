@@ -221,7 +221,7 @@ function celebrate() {
 responseButtons.forEach((button) => {
   button.addEventListener('click', () => {
     replyRevision += 1;
-    const positive = button.dataset.reply !== 'change';
+    const positive = button.dataset.reply === 'yes' || button.dataset.reply === 'maybe';
     const answer = button.textContent.trim();
     responseButtons.forEach((option) => option.setAttribute('aria-pressed', String(option === button)));
 
@@ -232,7 +232,7 @@ responseButtons.forEach((button) => {
     replyCat.hidden = !positive;
     replyMessage.textContent = positive
       ? 'Ура! Тогда до встречи в субботу. Уже жду :)'
-      : 'Конечно. Давай придумаем, как нам обоим будет удобно.';
+      : button.dataset.reply === 'no' ? 'Понимаю. Спасибо, что ответила :)' : 'Конечно. Давай придумаем, как нам обоим будет удобно.';
 
     const draft = encodeURIComponent(answer);
     sendReply.textContent = hasRecipient ? 'Открыть наш чат' : 'Открыть Telegram';
