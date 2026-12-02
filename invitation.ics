@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//December Story//Invitation//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:december-story-20261205T100000Z@invitation.invalid
+DTSTAMP:20261202T183000Z
+DTSTART:20261205T100000Z
+DTEND:20261205T110000Z
+SUMMARY:Декабрьское приключение
+LOCATION:Котокафе «МЯУ»\, Чапаева\, 17\, Екатери
+ нбург
+GEO:56.817134;60.613851
+DESCRIPTION:Встречаемся в 15:00 по времени Екате
+ ринбурга.
+END:VEVENT
+END:VCALENDAR
